@@ -8,8 +8,9 @@ document.getElementById('b').onclick = async () => {
   const out = document.getElementById('out');
   out.textContent = 'working...';
   const bodies = [
-    {price_amount:24, price_currency:'usd', order_id:'oyolo-bounty-24-v2', order_description:'Bounty Hunter Ops', success_url:'https://12linli.github.io/oyolo-store/thanks-bounty.html', cancel_url:'https://12linli.github.io/oyolo-store/bounty.html'},
-    {price_amount:12, price_currency:'usd', order_id:'oyolo-prompts-12-v2', order_description:'Agent Operator Prompt Pack', success_url:'https://12linli.github.io/oyolo-store/thanks-prompts.html', cancel_url:'https://12linli.github.io/oyolo-store/prompts.html'}
+    {price_amount:24, price_currency:'usd', order_id:'oyolo-bounty-24-v2', order_description:'Bounty Hunter Ops', success_url:'https://oyolo-store.pages.dev/thanks-bounty.html', cancel_url:'https://oyolo-store.pages.dev/bounty.html'},
+    {price_amount:12, price_currency:'usd', order_id:'oyolo-prompts-12-v2', order_description:'Agent Operator Prompt Pack', success_url:'https://oyolo-store.pages.dev/thanks-prompts.html', cancel_url:'https://oyolo-store.pages.dev/prompts.html'},
+    {price_amount:19, price_currency:'usd', order_id:'oyolo-checklist-19-v3', order_description:'AI Agent Pre-Launch Security Checklist Pack', success_url:'https://oyolo-store.pages.dev/thanks.html', cancel_url:'https://oyolo-store.pages.dev/'}
   ];
   let lines = [];
   for (const body of bodies) {
