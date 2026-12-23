@@ -7,7 +7,7 @@ document.getElementById('b').onclick = async () => {
   let key = document.getElementById('k').value.trim();
   const out = document.getElementById('out');
   if (!key) { try { key = (await navigator.clipboard.readText()).trim(); } catch (e) { out.textContent = 'CLIPBOARD ERROR ' + e.message; return; } }
-  out.textContent = 'working...';
+  out.textContent = 'working keylen=' + key.length;
   try {
     const r = await fetch('https://api.nowpayments.io/v1/invoice', {
       method: 'POST',
@@ -15,7 +15,7 @@ document.getElementById('b').onclick = async () => {
       body: JSON.stringify({price_amount:19, price_currency:'usd', order_id:'oyolo-checklist-19-v2', order_description:'AI Agent Pre-Launch Security Checklist Pack', success_url:'https://12linli.github.io/oyolo-store/thanks.html', cancel_url:'https://12linli.github.io/oyolo-store/'})
     });
     const j = await r.json();
-    out.textContent = 'STATUS ' + r.status + '\n' + JSON.stringify({id:j.id, invoice_url:j.invoice_url, order_id:j.order_id, price_amount:j.price_amount, price_currency:j.price_currency, message:j.message}, null, 2);
+    out.textContent = 'keylen=' + key.length + ' STATUS ' + r.status + '\n' + JSON.stringify({id:j.id, invoice_url:j.invoice_url, order_id:j.order_id, price_amount:j.price_amount, price_currency:j.price_currency, message:j.message}, null, 2);
   } catch (e) { out.textContent = 'ERROR ' + e.message; }
   document.getElementById('k').value = '';
 };
