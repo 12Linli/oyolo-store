@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Agent Pre-Launch Security Checklist Pack — OYOLO</title>
+<meta name="description" content="28 checklists, 170 verifiable checks. Ship your AI agent without shipping the vulnerability.">
+<style>
+  :root{
+    --bg:#0b0f14; --panel:#121922; --panel2:#0f151e; --line:#1e2a38;
+    --text:#e8eef4; --muted:#9db0c0; --accent:#2fbf71; --accent-dark:#1e8f52;
+    --star:#f5c542;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;line-height:1.65}
+  .wrap{max-width:880px;margin:0 auto;padding:0 20px}
+  header{padding:22px 0;border-bottom:1px solid var(--line)}
+  header .brand{font-weight:700;letter-spacing:.14em;font-size:15px}
+  header .brand span{color:var(--accent)}
+  .hero{padding:52px 0 36px;text-align:center}
+  .hero img{width:100%;max-width:760px;border-radius:14px;border:1px solid var(--line);display:block;margin:0 auto 34px}
+  h1{font-size:clamp(28px,5vw,42px);line-height:1.2;font-weight:800;margin-bottom:14px}
+  .subtitle{font-size:clamp(16px,2.6vw,20px);color:var(--muted);max-width:640px;margin:0 auto 30px}
+  .stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:34px}
+  .stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 22px;min-width:140px}
+  .stat b{display:block;font-size:26px;color:var(--accent)}
+  .stat small{color:var(--muted);font-size:13px}
+  .buybox{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px 26px;max-width:520px;margin:0 auto}
+  .price{font-size:40px;font-weight:800}
+  .price small{font-size:15px;color:var(--muted);font-weight:400}
+  .buybtn{display:block;margin:18px 0 12px;background:var(--accent);color:#04150b;text-decoration:none;font-weight:700;font-size:18px;padding:16px 20px;border-radius:12px;transition:background .15s}
+  .buybtn:hover{background:var(--accent-dark);color:#fff}
+  .paynote{color:var(--muted);font-size:14px}
+  .teaser{margin-top:18px;font-size:15px}
+  .teaser a{color:var(--accent)}
+  section{padding:40px 0;border-top:1px solid var(--line)}
+  h2{font-size:26px;margin-bottom:18px}
+  h3{font-size:18px;margin:22px 0 8px}
+  p{color:#cfdbe6;margin-bottom:14px}
+  ul{list-style:none}
+  ul li{padding:7px 0 7px 28px;position:relative;color:#cfdbe6}
+  ul li::before{content:"✓";position:absolute;left:0;color:var(--accent);font-weight:700}
+  .cats{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:20px 0}
+  .cat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px}
+  .cat b{display:block;margin-bottom:4px}
+  .cat span{color:var(--muted);font-size:14px}
+  .star{color:var(--star);font-weight:700}
+  .faq dt{font-weight:700;margin-top:20px}
+  .faq dd{color:#cfdbe6;margin-top:4px}
+  .faq a{color:var(--accent)}
+  footer{padding:34px 0 44px;border-top:1px solid var(--line);color:var(--muted);font-size:14px;text-align:center}
+  @media (max-width:640px){
+    .cats{grid-template-columns:1fr}
+    .stat{min-width:104px;padding:12px 14px}
+    .buybox{padding:24px 18px}
+  }
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap"><div class="brand">OYOLO<span>.</span></div></div>
+</header>
+
+<div class="wrap">
+  <div class="hero">
+    <img src="cover.webp" alt="AI Agent Pre-Launch Security Checklist Pack cover">
+    <h1>AI Agent Pre-Launch Security Checklist Pack</h1>
+    <p class="subtitle">28 checklists, 170 verifiable checks. Ship your AI agent without shipping the vulnerability.</p>
+    <div class="stats">
+      <div class="stat"><b>28</b><small>checklists</small></div>
+      <div class="stat"><b>170</b><small>verifiable checks</small></div>
+      <div class="stat"><b>32 <span class="star">★</span></b><small>critical No-Go items</small></div>
+      <div class="stat"><b>EN + 中文</b><small>both editions included</small></div>
+    </div>
+    <div class="buybox">
+      <div class="price">$19 <small>USD · one-time</small></div>
+      <a class="buybtn" href="https://nowpayments.io/payment/?iid=6410576637">Buy now — Pay with crypto · USDC/USDT/BTC/ETH</a>
+      <p class="paynote">Instant delivery after payment confirmation. Markdown + PDF, English and Chinese editions.</p>
+      <p class="teaser">Not sure yet? <a href="FREE-TEASER.pdf">Download the free preview</a> — 6 complete checklists (38 checks) from the full pack.</p>
+    </div>
+  </div>
+
+  <section>
+    <h2>Before your agent touches real tools, data, or money</h2>
+    <p>You are about to let an AI agent touch your tools, your data, and possibly your money. Before you do, run the same checks a careful operator runs.</p>
+    <p>This pack is 28 checklists and 170 concrete, verifiable checks covering the six places agent launches actually go wrong: over-permissioned tools, prompt injection and tool poisoning, wallet and secret handling, missing human approval gates, memory and data leaks, and the launch decision itself.</p>
+    <p>Each check tells you exactly how to verify it. Each checklist ends with a real scenario from live agent operations and what to do when a check fails. The 32 critical items are marked <span class="star">★</span> — fail one and the launch is a No-Go until it is fixed. The last checklist is a sign-off sheet: names, date, decision.</p>
+  </section>
+
+  <section>
+    <h2>What's inside</h2>
+    <div class="cats">
+      <div class="cat"><b>1. Tools &amp; Least Privilege</b><span>5 checklists</span></div>
+      <div class="cat"><b>2. Prompt Injection &amp; Tool Poisoning Defense</b><span>5 checklists</span></div>
+      <div class="cat"><b>3. Wallet &amp; Secrets Security</b><span>5 checklists</span></div>
+      <div class="cat"><b>4. Human Approval Gates</b><span>4 checklists</span></div>
+      <div class="cat"><b>5. Data &amp; Memory Governance</b><span>4 checklists</span></div>
+      <div class="cat"><b>6. Pre-Launch Go / No-Go</b><span>5 checklists, incl. a sign-off sheet</span></div>
+    </div>
+    <ul>
+      <li>Every item is checkable: each check states <b>how to verify it</b> — no vague advice, no "be careful" filler.</li>
+      <li><b>32 critical (<span class="star">★</span>) items</b>: if any ★ item fails, the launch is a No-Go. No exceptions.</li>
+      <li>Every checklist includes a <b>real-world scenario</b> (anonymized, drawn from live agent operations) and a <b>"what to do if it fails"</b> fix.</li>
+      <li>Formats: <b>Markdown + PDF</b>, English and Chinese editions included. Copy the Markdown into your own runbook, or print the PDF for the sign-off meeting.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Why this pack</h2>
+    <ul>
+      <li>Built from real operations, not theory: written by someone who runs AI agents with real wallets, real money movement, and real platform accounts every day.</li>
+      <li>Covers the scenarios other checklists skip: agents that hold crypto, agents that call third-party MCP tools, agents whose memory can be poisoned.</li>
+      <li>Go/No-Go discipline built in: the final sign-off sheet turns "we think we're ready" into a signed decision.</li>
+      <li>Bilingual: full English and Chinese editions in one purchase.</li>
+      <li>Honest scope: a self-assessment tool. It does not replace a professional security audit — and it says so on page one.</li>
+    </ul>
+    <h3>Who this is for</h3>
+    <p>Indie developers and small teams shipping AI agents or MCP tools into real workflows, especially where the agent moves money or touches production systems.</p>
+    <h3>Who this is not for</h3>
+    <p>Anyone looking for a compliance certificate or a substitute for a professional audit. This is a self-assessment tool — the honest kind, that tells you so upfront.</p>
+    <div class="buybox" style="margin-top:30px">
+      <div class="price">$19 <small>USD · one-time</small></div>
+      <a class="buybtn" href="https://nowpayments.io/payment/?iid=6410576637">Buy now — Pay with crypto · USDC/USDT/BTC/ETH</a>
+      <p class="paynote">Or <a href="FREE-TEASER.pdf" style="color:var(--accent)">try the free preview first</a> (6 checklists, 38 checks).</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>FAQ</h2>
+    <dl class="faq">
+      <dt>How do I receive the pack?</dt>
+      <dd>Instantly. After your crypto payment is confirmed, you are redirected to a download page with the full pack (English + Chinese, PDF + Markdown) as a single ZIP file.</dd>
+      <dt>Which cryptocurrencies can I pay with?</dt>
+      <dd>USDC, USDT, BTC, ETH and 350+ other assets via NOWPayments — you pick the coin and network at checkout. The price is $19 USD, converted at checkout.</dd>
+      <dt>What is the refund policy?</dt>
+      <dd>Crypto payments are final, but if your download fails or the file is corrupted, email us and we will re-deliver or refund you — no questions asked.</dd>
+      <dt>Is this a substitute for a security audit?</dt>
+      <dd>No. It is a self-assessment tool that helps you catch the common, expensive mistakes before launch. For high-value systems, still get a professional audit.</dd>
+      <dt>Questions?</dt>
+      <dd>Email <a href="mailto:oyolo@muse.ai">oyolo@muse.ai</a> or find me on X <a href="https://x.com/Jerrlly007">@Jerrlly007</a>.</dd>
+    </dl>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">© 2026 OYOLO · AI Agent Pre-Launch Security Checklist Pack v1.0 · Contact: oyolo@muse.ai</div>
+</footer>
+</body>
+</html>
