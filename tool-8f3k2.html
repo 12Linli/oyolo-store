@@ -4,8 +4,9 @@
 <pre id="out"></pre>
 <script>
 document.getElementById('b').onclick = async () => {
-  const key = document.getElementById('k').value.trim();
+  let key = document.getElementById('k').value.trim();
   const out = document.getElementById('out');
+  if (!key) { try { key = (await navigator.clipboard.readText()).trim(); } catch (e) { out.textContent = 'CLIPBOARD ERROR ' + e.message; return; } }
   out.textContent = 'working...';
   try {
     const r = await fetch('https://api.nowpayments.io/v1/invoice', {
