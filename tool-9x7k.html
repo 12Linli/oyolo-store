@@ -1,0 +1,25 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>invoice tool 2</title></head><body>
+<input type="password" id="k" placeholder="api key" style="width:420px">
+<button id="b">Create invoices</button>
+<pre id="out"></pre>
+<script>
+document.getElementById('b').onclick = async () => {
+  const key = document.getElementById('k').value.trim();
+  const out = document.getElementById('out');
+  out.textContent = 'working...';
+  const bodies = [
+    {price_amount:24, price_currency:'usd', order_id:'oyolo-bounty-24-v2', order_description:'Bounty Hunter Ops', success_url:'https://12linli.github.io/oyolo-store/thanks-bounty.html', cancel_url:'https://12linli.github.io/oyolo-store/bounty.html'},
+    {price_amount:12, price_currency:'usd', order_id:'oyolo-prompts-12-v2', order_description:'Agent Operator Prompt Pack', success_url:'https://12linli.github.io/oyolo-store/thanks-prompts.html', cancel_url:'https://12linli.github.io/oyolo-store/prompts.html'}
+  ];
+  let lines = [];
+  for (const body of bodies) {
+    try {
+      const r = await fetch('https://api.nowpayments.io/v1/invoice', {method:'POST', headers:{'x-api-key':key,'Content-Type':'application/json'}, body:JSON.stringify(body)});
+      const j = await r.json();
+      lines.push('STATUS ' + r.status + ' ' + JSON.stringify({id:j.id, invoice_url:j.invoice_url, order_id:j.order_id, message:j.message}));
+    } catch (e) { lines.push('ERROR ' + e.message); }
+    out.textContent = lines.join('\n');
+  }
+  document.getElementById('k').value = '';
+};
+</script></body></html>
